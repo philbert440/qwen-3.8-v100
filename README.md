@@ -27,9 +27,9 @@ Every pin is in [`pins.env`](pins.env). It also holds the HF revisions:
 | [philbert440/Qwen3.8-27B-W4A16-AWQ](https://huggingface.co/philbert440/Qwen3.8-27B-W4A16-AWQ) | `7908d42a71077a5e4dc458f273682b12dfe384a0` |
 | [philbert440/Qwen3.8-27B-NVFP4](https://huggingface.co/philbert440/Qwen3.8-27B-NVFP4) | `8214a60ac546c3aa56121e9faa6681239349377a` |
 | [philbert440/Qwen3.8-27B-Uncensored-Aggressive-W4A16-AWQ](https://huggingface.co/philbert440/Qwen3.8-27B-Uncensored-Aggressive-W4A16-AWQ) | `a3c0c1c5a606b1ecd152e57bc5afe3ce8138696b` |
-| [philbert440/Qwen3.8-27B-Uncensored-Cyber-W4A16-AWQ](https://huggingface.co/philbert440/Qwen3.8-27B-Uncensored-Cyber-W4A16-AWQ) | `d6db3e17ccf92e0082001019bf932b34beb81764` |
+| [philbert440/Qwen3.8-27B-Uncensored-Cyber-W4A16-AWQ](https://huggingface.co/philbert440/Qwen3.8-27B-Uncensored-Cyber-W4A16-AWQ) | `df1df126add1a42bbd118730d1acc710b76ac9da` |
 | [philbert440/Qwen3.8-27B-Uncensored-Aggressive-NVFP4](https://huggingface.co/philbert440/Qwen3.8-27B-Uncensored-Aggressive-NVFP4) | `a20d02eaf705de4848592dd6b0a90ddaad34600c` |
-| [philbert440/Qwen3.8-27B-Uncensored-Cyber-NVFP4](https://huggingface.co/philbert440/Qwen3.8-27B-Uncensored-Cyber-NVFP4) | `09479278677e5ca7638148b2cff1a67ec966a08a` |
+| [philbert440/Qwen3.8-27B-Uncensored-Cyber-NVFP4](https://huggingface.co/philbert440/Qwen3.8-27B-Uncensored-Cyber-NVFP4) | `cf3d261dd3ad1535906246b253e6725baf56e6e5` |
 
 ## Install
 
